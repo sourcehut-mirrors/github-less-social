@@ -114,13 +114,14 @@ If you want to make a small contribution to the maintenance of this & other
 projects:
 
 Crowdfunding
-	• Liberapay: `toastal <https://liberapay.com/toastal>`_
+	• Liberapay: `<https://liberapay.com/toastal>`_
+	• Buy Me a Coffee: `<https://buymeacoffee.com/toastal>`_
 
 Cryptocurrency
-	• Bitcoin: 39nLVxrXPnD772dEqWFwfZZbfTv5BvV89y_
-	  (`BTC verified on Keybase <https://keybase.io/toastal/sigchain#690220ca450a3e73ff800c3e059de111d9c1cd2fcdaf3d17578ad312093fff2c0f>`_)
-	• Zcash (unshielded): t1a9pD1D2SDTTd7dbc15KnKsyYXtGcjHuZZ_
-	  (`ZEC verified on Keybase <https://keybase.io/toastal/sigchain#65c0114a3c8ffb46e39e4d8b5ee0c06c9eb97a02c4f6c42a2b157ca83b8c47c70f>`_)
+	• Bitcoin: bc1qs389q6prm9a4s5zkg4ulm2chp5emh84cddhmmg_
+	• Bitcoin Cash: qz95mv5v02ekwaceskhj3pdnw3ywu93vev3y4agmw3_
+	• Zcash: t1NFArnxbtmTk7Ab91stfPehozuufSDpK3A_
 
-.. _39nLVxrXPnD772dEqWFwfZZbfTv5BvV89y: bitcoin://39nLVxrXPnD772dEqWFwfZZbfTv5BvV89y?message=Funding%20toastal%E2%80%99s%20nvim-tree-sitter-unicode-conceal%20development
-.. _t1a9pD1D2SDTTd7dbc15KnKsyYXtGcjHuZZ: zcash://t1a9pD1D2SDTTd7dbc15KnKsyYXtGcjHuZZ?message=Funding%20toastal%E2%80%99s%20nvim-tree-sitter-unicode-conceal%20development
+.. _bc1qs389q6prm9a4s5zkg4ulm2chp5emh84cddhmmg: bitcoin:bc1qs389q6prm9a4s5zkg4ulm2chp5emh84cddhmmg?message=Funding%20toastal%E2%80%99s%20github-less-social%20development
+.. _qz95mv5v02ekwaceskhj3pdnw3ywu93vev3y4agmw: bitcoincash:qz95mv5v02ekwaceskhj3pdnw3ywu93vev3y4agmw3?message=Funding%20toastal%E2%80%99s%20github-less-social%20development
+.. _t1NFArnxbtmTk7Ab91stfPehozuufSDpK3A: zcash:t1NFArnxbtmTk7Ab91stfPehozuufSDpK3A?message=Funding%20toastal%E2%80%99s%20github-less-social%20development
