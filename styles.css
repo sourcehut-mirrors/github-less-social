@@ -81,6 +81,10 @@
 	 * be in English to support). But if it *can* be if it can be placed here,
 	 * there will be an effort to keep these in sync.
 	 */
+	[data-testid="diff-content"] > * > :is([class^="wrapper__"],[class*=" wrapper__"]):has([class^="animatedImage__"],[class*=" animatedImage__"]),
+	is:([class^="FooterDivider_footerDivider"],[class*=" FooterDivider_footerDivider"]),
+	.js-confetti-party,
+
 	.flash:has(a[href^="/join"]),
 
 	aside[aria-label="Explore"],

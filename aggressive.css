@@ -23,9 +23,6 @@
 	}
 
 	/* Blocking elements from aggressive list */
-	[data-testid="diff-content"] > * > :is([class^="wrapper__"],[class*=" wrapper__"]):has([class^="animatedImage__"],[class*=" animatedImage__"]),
-	is:([class^="FooterDivider_footerDivider"],[class*=" FooterDivider_footerDivider"]),
-
 	:is(.ActionListItem, .diffbar-item):has(a:is([href^="/codespaces"], [href$="/codespaces"], [href^="https://github.com/codespaces"], [href^="/explore"])),
 	.Header a:is([href^="/codespaces"], [href^="/explore"], [href^="/marketplace"]),
 

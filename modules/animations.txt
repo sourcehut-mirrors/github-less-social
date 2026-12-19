@@ -12,3 +12,4 @@
 
 github.com##[data-testid="diff-content"] > * > :is([class^="wrapper__"],[class*=" wrapper__"]):has([class^="animatedImage__"],[class*=" animatedImage__"])
 github.com##:is([class^="FooterDivider_footerDivider"],[class*=" FooterDivider_footerDivider"])
+github.com##.js-confetti-party
